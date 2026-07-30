@@ -1,0 +1,9 @@
+pyyaml
+questionary
+requests
+spacy
+deep-translator
+genanki
+fugashi
+ipadic
+pykakasi

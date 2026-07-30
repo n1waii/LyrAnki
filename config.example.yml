@@ -1,0 +1,29 @@
+language:
+  target_code: "ja"
+  source_code: "en"
+
+nlp:
+  spacy_model: "ja_core_news_sm"
+  included_pos:
+    - NOUN
+    - VERB
+    - ADJ
+    - ADV
+  ignore_words:
+    - "こと"
+    - "もの"
+
+translation:
+  provider: "google"
+
+anki:
+  deck_name: "LyrAnki - Target Language"
+  deck_id: 2059400110
+  model_name: "LyrAnki Vocab"
+  model_id: 1607392319
+  card_type: "word"
+  furigana: true
+  tags:
+    - "LyrAnki"
+  min_frequency: 1
+  max_cards: 50
