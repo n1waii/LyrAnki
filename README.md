@@ -19,7 +19,7 @@ A command-line tool that generates Anki flashcards automatically from song lyric
 
 1. **Clone the repository and set up a virtual environment**
    ```bash
-   git clone https://github.com/yourusername/LyrAnki.git
+   git clone https://github.com/n1waii/LyrAnki.git
    cd LyrAnki
    python3 -m venv .venv
    source .venv/bin/activate
