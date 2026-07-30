@@ -1,4 +1,7 @@
 # LyrAnki
+<img width="600" height=auto alt="lryanki_banner_white_rounded" src="https://github.com/user-attachments/assets/e30d9ebf-ca01-451a-89cc-2147998a8d6e" />
+
+
 
 A command-line tool that generates Anki flashcards automatically from song lyrics. It handles searching for lyrics, parsing the text to extract vocabulary or phrases, translating them, and compiling an Anki deck (`.apkg`), all configured via a simple YAML file.
 
